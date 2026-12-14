@@ -2,7 +2,7 @@
 
 **一层一层做图文，每一层都能单独改。**
 
-**▶ 工作台页面：[箱子图文工作台](https://xiangzi.apiaoqzh.site/xiangzi-workbench/)**
+**▶ 工作台介绍：[箱子图文工作台](https://xiangzi.apiaoqzh.site/xiangzi-workbench/)**
 
 一张图文卡片，交付时是一整张图；做的过程中，它被拆成素材、文字、版式、IP、合成五层分别确认。哪一层出了问题，就只回到那一层，其他层原样保留，不用整张重做。
 
